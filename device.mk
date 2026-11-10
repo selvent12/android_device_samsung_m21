@@ -21,7 +21,9 @@ $(call inherit-product, device/samsung/universal9611-common/common.mk)
 # Inherit A51 blobs
 $(call inherit-product, vendor/samsung/m21/m21-vendor.mk)
 
-DEVICE_PACKAGE_OVERLAYS += $(DEVICE_PATH)/overlay
+# Product overlays take precedence over the vendor RRO generated from the
+# common DEVICE_PACKAGE_OVERLAYS, so the m21 values are actually applied.
+PRODUCT_PACKAGE_OVERLAYS += $(DEVICE_PATH)/overlay
 
 # Screen H/W
 TARGET_SCREEN_HEIGHT := 2400
