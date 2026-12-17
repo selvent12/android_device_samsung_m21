@@ -1,5 +1,8 @@
 # Proprietary files - from Samsung package version M215FXXS3CWK2, unless pinned
 
+## Audio
+vendor/etc/APDV_Params.bin|f7975e858f54913f9492174e6759f5ae0673625c
+
 ## Sensors
 vendor/etc/sensors/hals.conf
 vendor/lib64/sensors.grip.so
