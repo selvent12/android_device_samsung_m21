@@ -4,3 +4,8 @@ bluetooth.device.default_name=Galaxy M21
 ## Fingerpint
 ro.vendor.fingerprint.type=rear
 ro.vendor.fingerprint.supports_gestures=true
+
+## NFC
+# The S3NRN82 HAL reads the firmware version of the chip from CORE_INIT_RSP. Without it, the version
+# is wrong and the firmware is written again at every NFC start.
+ro.vendor.nfc.legacy_core_init_rsp=true
